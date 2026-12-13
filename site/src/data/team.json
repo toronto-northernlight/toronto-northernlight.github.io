@@ -388,6 +388,16 @@
           "focus": "Galactic disk chemodynamics and Milky Way progenitors at high redshift.",
           "link": "https://laborbolato.github.io/",
           "photo": "/people/borbolato.jpg"
+        },
+        {
+          "name": "Yuhan Wen",
+          "affil": "U of T and Peking University (KIAA)",
+          "period": "Sep 2026 – Aug 2027",
+          "supervisors": "Seiji Fujimoto and Adam Muzzin",
+          "pillar": "observation",
+          "focus": "Coevolution of supermassive black holes and their host galaxies, and cold gas in quasar hosts.",
+          "link": "#",
+          "photo": "/people/wen.jpg"
         }
       ]
     }
