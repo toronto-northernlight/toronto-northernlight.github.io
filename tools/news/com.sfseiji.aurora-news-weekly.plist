@@ -8,7 +8,7 @@
   <key>ProgramArguments</key>
   <array>
     <string>/opt/miniconda3/bin/python3</string>
-    <string>__HOME__/.local/share/aurora_news/weekly_check.py</string>
+    <string>__HOME__/.local/share/aurora_news/run_weekly.py</string>
   </array>
   <key>StartCalendarInterval</key>
   <dict>
@@ -22,9 +22,10 @@
   <key>StandardErrorPath</key><string>__HOME__/Library/Logs/aurora_news.log</string>
   <key>EnvironmentVariables</key>
   <dict>
-    <key>PATH</key><string>/opt/miniconda3/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>PATH</key><string>__HOME__/.local/bin:__HOME__/.nvm/versions/node/v24.14.1/bin:/opt/miniconda3/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
     <key>TZ</key><string>America/Toronto</string>
     <key>PYTHONUNBUFFERED</key><string>1</string>
+    <key>AGY_CLI_DISABLE_AUTO_UPDATE</key><string>true</string>
   </dict>
   <key>ProcessType</key><string>Background</string>
 </dict>

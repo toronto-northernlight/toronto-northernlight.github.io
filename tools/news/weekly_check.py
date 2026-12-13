@@ -480,7 +480,7 @@ def render(out):
     if out.get("student_skipped"):
         L.append(f"（参考）学生の名前が第1著者に一致したが、指導教員が著者にいないので候補にしなかったもの: {len(out['student_skipped'])} 件"
                  "（同姓の別人がほとんど。一覧は候補ファイルの student_skipped）")
-    L += ["次の一手: Claude Code のセッションで /aurora-news を実行すると、一次資料での照合からカード案の作成まで進めます（公開は push の OK 後）。",
+    L += ["次の一手: 通常は週次で Antigravity が自動検証・公開まで実行します。手動で再処理する場合は /aurora-news を実行してください。",
           f"候補ファイル: {STATE_DIR}/candidates_latest.json"]
     return "\n".join(L)
 

@@ -6,7 +6,7 @@ SRC="$(cd "$(dirname "$0")" && pwd)"
 DEST="$HOME/.local/share/aurora_news"
 PLIST="$HOME/Library/LaunchAgents/com.sfseiji.aurora-news-weekly.plist"
 mkdir -p "$DEST" "$HOME/Library/Logs"
-for f in sweep.py weekly_check.py apply_cards.py state_tool.py; do
+for f in sweep.py weekly_check.py run_weekly.py apply_cards.py state_tool.py; do
   cp "$SRC/$f" "$DEST/$f"
 done
 sed "s#__HOME__#$HOME#g" "$SRC/com.sfseiji.aurora-news-weekly.plist" > "$PLIST"
